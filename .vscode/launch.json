@@ -1,0 +1,321 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Recursividad Anidada",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Anidada\\Anidada.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Anidada",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe build active file"
+        },
+        {
+            "name": "Recursividad Anidada",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Anidada\\Anidada2.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Anidada",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe build active file"
+        },
+        {
+            "name": "Recursividad Anidada",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Anidada\\Anidada1.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Anidada",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe build active file"
+        },
+        {
+            "name": "Recursividad en Cola",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Cola\\Cola.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Cola",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe build active file"
+        },
+         {
+            "name": "Recursividad en Cola",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Cola\\Cola2.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Cola",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe build active file"
+        },
+        {
+            "name": "Recursividad en Cola",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Cola\\cola1.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Cola",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe build active file"
+        },
+        {
+            "name": "Recursividad Directa",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Directa\\Directa.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Directa",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe build active file"
+        },
+         {
+            "name": "Recursividad Directa",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Directa\\Directa2.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Directa",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe build active file"
+        },
+        {
+            "name": "Recursividad Directa",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Directa\\directa1.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Directa",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe build active file"
+        },
+        {
+            "name": "Recursividad Indirecta o Cruzada",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\IndirectaOcruzada\\Indirecta.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\IndirectaOcruzada",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe build active file"
+        },
+                {
+            "name": "Recursividad Indirecta o Cruzada",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\IndirectaOcruzada\\Cruzada1.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\IndirectaOcruzada",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe build active file"
+        },
+         {
+            "name": "Recursividad Indirecta o Cruzada",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\IndirectaOcruzada\\Cruzada2.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\IndirectaOcruzada",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe build active file"
+        },
+        {
+            "name": "Recursividad Múltiple",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Multiple\\multiple1.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Multiple",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe build active file"
+        },
+        {
+            "name": "Recursividad Múltiple",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Multiple\\Multiple.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Multiple",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe build active file"
+        },
+        {
+            "name": "Recursividad Múltiple",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Multiple\\Multiple2.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "A:\\2-3-4semestre\\Estructura\\TiposRecursividad\\Multiple",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "C/C++: g++.exe build active file"
+        },
+        
+    ]
+}
